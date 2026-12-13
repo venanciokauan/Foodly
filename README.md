@@ -1,12 +1,16 @@
-<img src="./foodly-poster.png"></img>
+# React + Vite
 
-<h2 style="color: #E85D45;">SOBRE O FOODLY</h2>
-O Foodly é uma plataforma digital desenvolvida com o objetivo de simplificar a maneira como as pessoas descobrem, exploram e escolhem opções gastronômicas.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-A proposta do projeto surgiu da ideia de tornar a experiência de encontrar lugares para comer mais prática, intuitiva e agradável, reunindo informações relevantes em uma única plataforma.
+Currently, two official plugins are available:
 
-Por meio de uma interface moderna e uma navegação intuitiva, o Foodly busca facilitar a descoberta de novas experiências culinárias, ajudando usuários a encontrar opções que correspondam às suas preferências e necessidades.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-O projeto é direcionado a pessoas que buscam praticidade na hora de escolher onde comer, desde quem deseja conhecer novos estabelecimentos até aqueles que procuram opções para suas refeições cotidianas.
+## React Compiler
 
-Além de sua proposta funcional, o Foodly também é um projeto de desenvolvimento de software que busca explorar boas práticas de programação, organização de código, design de interfaces e experiência do usuário (UX/UI). 
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the Oxlint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
